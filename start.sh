@@ -24,15 +24,15 @@ fi
 
 echo "🗃️ Setting up database..."
 export PGHOST=/tmp
-su postgres -c "psql -h /tmp -c \"CREATE USER symfony WITH PASSWORD 'password';\" 2>/dev/null" || true
-su postgres -c "psql -h /tmp -c \"CREATE DATABASE symfony_db OWNER symfony;\" 2>/dev/null" || true
-su postgres -c "psql -h /tmp -c \"GRANT ALL PRIVILEGES ON DATABASE symfony_db TO symfony;\" 2>/dev/null" || true
-export DATABASE_URL="postgresql://symfony:password@localhost:5432/symfony_db?serverVersion=15&charset=utf8"
+su postgres -c "psql -h /tmp -c \"CREATE USER bystrovit WITH PASSWORD 'qwerty123';\" 2>/dev/null" || true
+su postgres -c "psql -h /tmp -c \"CREATE DATABASE bystrovit_db OWNER bystrovit;\" 2>/dev/null" || true
+su postgres -c "psql -h /tmp -c \"GRANT ALL PRIVILEGES ON DATABASE bystrovit_db TO bystrovit;\" 2>/dev/null" || true
+export DATABASE_URL="postgresql://bystrovit:qwerty123@localhost:5432/bystrovit_db?serverVersion=15&charset=utf8"
 export DATABASE_HOST="localhost"
 export DATABASE_PORT="5432"
-export DATABASE_NAME="symfony_db"
-export DATABASE_USER="symfony"
-export DATABASE_PASSWORD="password"
+export DATABASE_NAME="bystrovit_db"
+export DATABASE_USER="bystrovit"
+export DATABASE_PASSWORD="qwerty123"
 echo "🔄 Running migrations..."
 php bin/console doctrine:migrations:migrate --no-interaction
 

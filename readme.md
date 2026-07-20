@@ -46,7 +46,7 @@ php bin/console doctrine:fixtures:load --no-interaction
 **🗄️ Доступ к базе данных:**
 - **Хост:** `localhost`
 - **Порт:** `5432`
-- **База данных:** `symfony_db`
-- **Пользователь:** `symfony`
-- **Пароль:** `password`
+- **База данных:** `bystrovit_db`
+- **Пользователь:** `bystrovit`
+- **Пароль:** `qwerty123`
 

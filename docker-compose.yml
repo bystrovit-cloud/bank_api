@@ -21,7 +21,7 @@ services:
         volumes:
             - ./:/var/www/html
         environment:
-            - DATABASE_URL=postgresql://symfony:password@postgres:5432/symfony_db
+            - DATABASE_URL=postgresql://bystrovit:qwerty123@postgres:5432/bystrovit_db
         depends_on:
             - postgres
         networks:
@@ -30,9 +30,9 @@ services:
     postgres:
         image: postgres:15-alpine
         environment:
-            POSTGRES_DB: symfony_db
-            POSTGRES_USER: symfony
-            POSTGRES_PASSWORD: password
+            POSTGRES_DB: bystrovit_db
+            POSTGRES_USER: bystrovit
+            POSTGRES_PASSWORD: qwerty123
         ports:
             - "5432:5432"
         volumes:
